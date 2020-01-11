@@ -1,4 +1,4 @@
-Monolithic Architecture
+# Monolithic Architecture
 
 Maintain single application service for whole application(WAR/EAR).
 Issues
@@ -16,6 +16,7 @@ Pros
 
 Solution - Microservice
 
+# Microservices Architecture
 Microservices architecture is an application architectural design pattern to divide application into specific multiple services rather than having a single service.
 
 1. standalone loosely couple
@@ -43,3 +44,17 @@ Microservice - service per database
 Service Size
 Monilithic > SOA > Microservices
 
+Why Microservices?
+1.can divide the larger scope into smaller services which is 
+   - easy develop 
+   - easy understanding
+2. decouple and easy maintainability
+3. faster development and deployment
+5. less coordination and developer can work independently for each service.
+6. issues are isolated and easy debugging
+7. can easily do technology upgrade
+
+But....
+1. its complex to do end to end testing
+2. you would have to go through multiple databases to do a single transaction and its challenging
+3. 
